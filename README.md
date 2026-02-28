@@ -2,6 +2,10 @@
 最近我又添加了一些实用的工具书，例如Linux、Java的面试算法分析、设计模式等，也是由于更换工作对于一些平时不太注意的地方丢失了分数，在这里捡回来，对了我下面连接的图书下载都是1积分就可以下载了，要是你的CSDN没有积分，可以发我邮箱或者issues里面问我要，我邮箱发你
 <br>
 相当不错的图书，例如《数学之美》、《浪潮之巅》、《TCP/IP卷一/卷二/卷三》等
+
+### 工程方案文档
+
+- `docs/dubbo-zookeeper-upgrade-plan.md`：Dubbo ZooKeeper 注册中心升级方案（原地滚动升级 Runbook）
 ### 承蒙大家厚爱，我推荐一个网站：http://bestcbooks.com/
 ### 大数据 ：https://github.com/singgel/BIGDATA_LINE
 ### Java：https://github.com/singgel/JAVA 
